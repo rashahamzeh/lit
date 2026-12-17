@@ -25,7 +25,7 @@ def bias(a):
     lum=a.mean(2); ch=a.max(2)-a.min(2); m=(lum>0.3)&(ch<0.15)
     return 255*(a[...,1][m].mean()-(a[...,0][m].mean()+a[...,2][m].mean())/2)
 for f in sorted(glob.glob('raw_frames/*.png')):
-    n=os.path.basename(f); log=n.split('_')[0] in ('nas','nakache')
+    n=os.path.basename(f); log=n.split('_')[0] in ('nas','nakache','luca')
     a=np.asarray(Image.open(f).convert('RGB')).astype(np.float32)/255
     if log:
         a=stretch(a,0.3,99.7); a=wb(a,0.6); a=neutral_wb(a)
