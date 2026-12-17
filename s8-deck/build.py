@@ -35,7 +35,7 @@ S.append(f'''<section class="s"><div class="bg" style="background-image:url(img/
 <h1 style="font-size:150px;margin-top:40px">Season 8<br><span class="gold" style="font-style:italic;font-weight:600">is coming.</span></h1>
 <p style="font-size:34px;line-height:1.45;margin-top:48px;color:#E8E3D8;max-width:780px">11 new conversations, every Tuesday from 5 January 2027.<br>One coffee partner for the whole season.</p></div>{foot(1)}</section>''')
 # why nespresso
-S.append(f'''<section class="s"><div style="position:absolute;top:0;bottom:0;right:0;width:720px;background:url(img/moon_wide_shelf.jpg) center 20%/cover"></div><div style="position:absolute;top:0;bottom:0;right:0;width:720px;background:linear-gradient(90deg,#0B1F17 0%,rgba(11,31,23,0) 30%)"></div>
+S.append(f'''<section class="s"><div style="position:absolute;top:0;bottom:0;right:0;width:720px;background:url(img/nas_wide_shelf.jpg) center top/cover"></div><div style="position:absolute;top:0;bottom:0;right:0;width:720px;background:linear-gradient(90deg,#0B1F17 0%,rgba(11,31,23,0) 30%)"></div>
 <div style="position:absolute;left:96px;top:96px;width:1060px"><div class="tag">Why Nespresso</div>
 <h2 style="font-size:84px;margin:24px 0 36px">Every episode starts<br><span class="gold" style="font-style:italic;font-weight:600">with a mug.</span></h2>
 <p style="font-size:30px;line-height:1.5;color:#E8E3D8">Coffee is already on the set. Mugs sit on the table between Luca and his guest, and the wall of mugs behind them is the show's signature backdrop.</p>
@@ -71,7 +71,7 @@ S.append(f'''<section class="s" style="padding:96px"><div class="tag">Season 8 i
 n+=1
 inc=['<b>The LIT mug moment, presented by Nespresso.</b> Every guest, every episode','Nespresso on the table: the machine and cups on set, in every wide shot','Host-read message from Luca in all 11 episodes, in his own words','"Brewed with Nespresso" title card and lower-third every week','Sponsor credit in the captions of 22 trailers and 44 reels &amp; Quickfire clips','Season-long credit on YouTube, Spotify, Apple Podcasts and all audio platforms','Category exclusivity: the only coffee brand on LIT for the season']
 li=''.join(f'<div style="display:flex;gap:24px;padding:16px 0;border-bottom:1px solid #254D3A;font-size:28px"><span class="gold">—</span><span>{x}</span></div>' for x in inc)
-S.append(f'''<section class="s"><div style="position:absolute;top:0;bottom:0;right:0;width:700px;background:url(img/luca_cover.jpg) 78% center/cover"></div><div style="position:absolute;top:0;bottom:0;right:0;width:700px;background:linear-gradient(90deg,#0B1F17 0%,rgba(11,31,23,0) 35%)"></div>
+S.append(f'''<section class="s"><div style="position:absolute;top:0;bottom:0;right:0;width:700px;background:url(img/luca_cover.jpg) 54% center/cover"></div><div style="position:absolute;top:0;bottom:0;right:0;width:700px;background:linear-gradient(90deg,#0B1F17 0%,rgba(11,31,23,0) 35%)"></div>
 <div style="position:absolute;left:96px;top:90px;width:1080px"><div class="tag">The Nespresso season</div><h2 style="font-size:80px;margin:22px 0 30px">Season 8, <span class="gold" style="font-style:italic;font-weight:600">brewed with Nespresso.</span></h2>{li}
 <p style="font-size:26px;color:#B0BDB7;margin-top:34px;line-height:1.5">Let's pour the first cup together.<br><span style="color:#F2EDE4">info@lucaallam.com · lucaallam.com</span></p></div>{foot(n)}</section>''')
 open('index.html','w').write(f'<!DOCTYPE html><html><head><meta charset="utf-8"><title>LIT Season 8</title><style>{css}</style></head><body>{"".join(S)}</body></html>')
